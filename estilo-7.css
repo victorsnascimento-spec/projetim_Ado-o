@@ -1,0 +1,55 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:  Arial, Helvetica, sans-serif;
+    background-color: #eeeeee;
+}
+
+#cabecalho {
+    background-color: black;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+#conteudo {
+    width: 700px;
+    background-color: rgb(255, 255, 255);
+    border: 2px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.card{
+    border: 2px solid rgb(124, 124, 124);
+    background-color: rgb(160, 155, 155);
+    width: 500px;
+    border-radius: 10px;
+    margin: 0px auto;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+img{
+    display: block;
+    margin: 10px auto;
+    width: 90%;
+}
+
+#descricao{
+    margin: 15px 0px;
+}
+a{
+    background-color: rgb(153, 168, 168);
+    color: black;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: block;
+    width: 200px;
+    text-align: center;
+    margin: 0px auto;
+}
