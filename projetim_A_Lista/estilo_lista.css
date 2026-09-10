@@ -1,0 +1,83 @@
+li{
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    list-style-position: inside;
+    background-color: rgb(255, 255, 255);
+    width: 30%px;
+}
+
+body{
+    font-family:  Arial, Helvetica, sans-serif;
+    background-color: rgb(245, 242, 235);
+    text-align: center;
+}
+
+.card_titulo{
+    background-color: rgb(153, 19, 19);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    margin: 0 auto;
+}
+img{
+    display: block;
+    margin: 10px auto;
+    width: 300px;
+    margin-bottom: 15px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10px;
+}
+
+.card{
+    border: 2px solid rgb(255, 255, 255);
+    width: 500px;
+    border-radius: 10px;
+    margin: 0px auto;
+    margin-bottom: 15px;
+    padding: 15px;
+    list-style: none
+}
+a{
+    background-color: rgb(155, 5, 5);
+    color: rgb(255, 254, 254);
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: block;
+    width: 200px;
+    text-align: center;
+    margin: 0px auto;
+    border: 2px solid rgb(255, 255, 255);
+}
+#final{
+    background-color: rgb(155, 5, 5);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: block;
+    text-align: center;
+    border: 2px solid rgb(255, 255, 255);
+}
+#final_2{
+    background-color: rgb(155, 5, 5);
+    color: rgb(255, 255, 255);
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: block;
+    text-align: center;
+    border: 2px solid rgb(255, 255, 255);
+}
+iframe{
+    width: 450px;
+    border-radius: 10px;
+    margin: 0px auto;
+    margin-bottom: 15px;
+    padding: 15px;
+    list-style: none
+}
