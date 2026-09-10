@@ -1,0 +1,43 @@
+li{
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    list-style-position: inside;
+    background-color: pink;
+    width: 300px;
+}
+
+body{
+    background-color: palevioletred;
+}
+
+.card1{
+    background-color: papayawhip;
+    padding: 5px;
+}
+
+/* alterar <li> só da lista2 */
+
+.card2 li{
+    background-color: crimson;
+    list-style: none;
+    margin-top: 5px;
+    margin-bottom: 5px; /*deixa sem marcador */
+}
+.card2 h4{
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+.card3{
+    list-style-type: lower-alpha;
+    list-style-type: lower-greek;
+    list-style-type: lower-roman;
+    list-style-type: upper-alpha;
+    list-style-type: upper-latin;
+    list-style-type: upper-roman;
+}
+
+.card3 li{
+    background-color: blueviolet;
+}
