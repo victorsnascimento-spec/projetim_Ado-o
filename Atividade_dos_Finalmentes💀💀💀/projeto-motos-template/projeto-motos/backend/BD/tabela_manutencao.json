@@ -1,0 +1,22 @@
+[
+  {
+    "id": "45c55dc0-6ec5-4a67-b5b9-fa09b0ace41f",
+    "nome": "wdwadaw",
+    "email": "wdad2@awdwad",
+    "telefone": "2424",
+    "modelo": "volt-S1",
+    "tipo_manutencao": "revisao",
+    "data_entrada": "2026-12-28",
+    "descricao": "wadawdd"
+  },
+  {
+    "id": "4d568641-8f56-4463-82f3-4d5d502798c5",
+    "nome": "VÍCTOR DE SOUZA CIRULLI DO NASCIMENTO",
+    "email": "victor.s.nascimento@edu.senai.br",
+    "telefone": "1999999999999",
+    "modelo": "volt-urban",
+    "tipo_manutencao": "revisao",
+    "data_entrada": "2026-12-29",
+    "descricao": "asdfghjklçpoiuytrewqzxcvbnm"
+  }
+]
